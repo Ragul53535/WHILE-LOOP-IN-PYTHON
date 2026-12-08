@@ -1,5 +1,16 @@
 #while loop
 
+#REQUIREMENTS:0 1 1 2 3 5 8 13 ...<=50
+
+a = 0
+b = 1
+
+while a < 50:
+    print(a,end=' ')
+    c = a + b
+    a = b
+    b = c
+
 #REQUIREMENTS:1 1 2 3 3 5 4 7 5 9 6 11... <=50
 
 count1 = 1
